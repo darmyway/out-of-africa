@@ -1,0 +1,4 @@
+/* New Out of Africa colours for the dashboard, on top of site.css */
+@font-face{font-family:Ojuju;src:url(../assets/fonts/ojuju-latin-wght-normal.woff2) format('woff2');font-weight:200 800;font-display:swap}
+.bg-walnut{background-color:#24120b!important}.hover\:bg-walnut:hover{background-color:#24120b!important}.text-walnut{color:#24120b}.bg-olive{background-color:#ab2c18!important}.text-olive{color:#ab2c18!important}
+h1,h2,.font-display{font-family:Ojuju,Inter,sans-serif!important;font-weight:800!important;letter-spacing:-.01em}

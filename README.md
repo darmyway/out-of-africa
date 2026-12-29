@@ -2,7 +2,7 @@
 
 Marketplace website for original work by African artists, with a private dashboard ("Studio") for managing everything.
 
-- **Website:** `public/` (static pages, Tailwind CSS, vanilla JS)
+- **Website:** `public/` (static pages, plain CSS, vanilla JS)
 - **Dashboard:** `public/admin/` → open `/admin` on the live site
 - **API:** `functions/` (Cloudflare Pages Functions)
 - **Data:** Cloudflare D1 database (`DB`) · **Photos:** Workers KV (`MEDIA`)
@@ -37,7 +37,9 @@ Tables are created automatically on first visit, and the current catalogue (from
 
 ## Changing the design
 
-Styles are compiled Tailwind. After changing classes in `public/`, run:
+The website pages are generated. Change the shared header, footer or page content in `design/build.mjs`, then run `node design/build.mjs`. Website styles are in `public/assets/css/oa.css` and behaviour is in `public/assets/js/oa.js`.
+
+Only the dashboard still uses compiled Tailwind (`site.css`), with the new colours added in `public/admin/brand.css`. After changing classes in the dashboard, run:
 
 ```
 npx tailwindcss@3 -c design/tailwind.config.js -i design/input.css -o public/assets/css/site.css --minify

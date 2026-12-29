@@ -120,7 +120,7 @@ export default {
    "dimensions": "",
    "weight": "",
    "year": "",
-   "price": null,
+   "price": 1800,
    "status": "available",
    "images": [
     "assets/img/artworks/the-big-five-of-africa.jpg"
@@ -136,7 +136,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, polished",
-   "price": null,
+   "price": 2200,
    "status": "available",
    "images": [
     "assets/img/artworks/pride-and-buffalo.jpg"
@@ -152,7 +152,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, polished",
-   "price": null,
+   "price": 1300,
    "status": "available",
    "images": [
     "assets/img/artworks/prowling-cheetah.jpg"
@@ -168,7 +168,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood on a natural wood base",
-   "price": null,
+   "price": 1800,
    "status": "available",
    "images": [
     "assets/img/artworks/under-the-acacia.jpg"
@@ -184,7 +184,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, polished",
-   "price": null,
+   "price": 1500,
    "status": "available",
    "images": [
     "assets/img/artworks/sleeping-lion.jpg"
@@ -200,7 +200,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, natural red finish",
-   "price": null,
+   "price": 1500,
    "status": "available",
    "images": [
     "assets/img/artworks/lions-on-the-branch.jpg"
@@ -216,7 +216,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, polished",
-   "price": null,
+   "price": 1600,
    "status": "available",
    "images": [
     "assets/img/artworks/leopards-on-the-branch.jpg"
@@ -232,7 +232,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, natural red finish",
-   "price": null,
+   "price": 1250,
    "status": "available",
    "images": [
     "assets/img/artworks/cape-buffalo.jpg"
@@ -248,7 +248,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood",
-   "price": null,
+   "price": 2400,
    "status": "available",
    "images": [
     "assets/img/artworks/the-great-migration.jpg"
@@ -263,7 +263,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood, polished",
-   "price": null,
+   "price": 1100,
    "status": "available",
    "images": [
     "assets/img/artworks/standing-antelope.jpg"
@@ -278,7 +278,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood",
-   "price": null,
+   "price": 2000,
    "status": "available",
    "images": [
     "assets/img/artworks/the-buffalo-hunt-study.jpg"
@@ -293,7 +293,7 @@ export default {
    "artist": "stan-kisilu",
    "category": "Wood carving",
    "medium": "Hand carved wood",
-   "price": null,
+   "price": 2500,
    "status": "commission",
    "images": [
     "assets/img/artworks/standing-lion-life-size.jpg"
